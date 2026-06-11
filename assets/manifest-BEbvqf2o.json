@@ -1,0 +1,21 @@
+{
+  "name": "Renacer Seguridad - RoT 3.0",
+  "short_name": "RenacerApp",
+  "description": "A comprehensive security management web application for Renacer Seguridad SRL, integrating AI-powered monitoring, logistics, and field operations management.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "icons/icon-192x192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icons/icon-512x512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}
